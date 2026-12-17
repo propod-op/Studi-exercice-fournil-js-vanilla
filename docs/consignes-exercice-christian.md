@@ -52,11 +52,11 @@ Consignes :
 
 ✅ Faites en sorte que la première photo occupe 2 colonnes (span 2) sur grand écran.
 
-✅ Mettez en page la section « Infos pratiques » (adresse, horaires, téléphone) : 2 colonnes égales avec Grid.
+❌ Mettez en page la section « Infos pratiques » (adresse, horaires, téléphone) : 2 colonnes égales avec Grid.
 
-❌ Sur chaque figure, ajoutez un badge « Nouveau » en position: absolute (parent en relative) sur 2 d'entre elles.
+✅ Sur chaque figure, ajoutez un badge « Nouveau » en position: absolute (parent en relative) sur 2 d'entre elles.
 
-❌ Rendez le header collant (position: sticky; top: 0; z-index: 10).
+✅ Rendez le header collant (position: sticky; top: 0; z-index: 10).
 
 ❌ Réduisez la fenêtre : la galerie s'adapte-t-elle sans aucune media query ?
 

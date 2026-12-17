@@ -35,13 +35,19 @@ body * {
 
 /* Mise en page du HEADER et de la NAV*/
 header {
-  position: relative;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+
   display: flex;
   justify-content: center;
   align-items: center;
+
   width: 100%;
   height: 75px;
+
   background-color: var(--brown-color-1);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
 }
 
 /* ---- LA BARRE DE NAVIGATION ---- */
@@ -215,6 +221,18 @@ article h3 {
   padding: 0.5rem 1rem;
   font-size: 1.2rem;
   min-height: 48px;
+}
+
+article span.nouveau {
+  position: absolute;
+  background-image: url("../images/badge-nouveau.png");
+  background-size: contain;
+  transform: rotate(10deg);
+
+  top: 50px;
+  right: 5px;
+  width: 80px;
+  height: 80px;
 }
 
 /* les images des articles sont en 330x220px */
