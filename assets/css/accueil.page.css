@@ -1,0 +1,15 @@
+figure {
+  position: relative;
+}
+
+figure img {
+  border-radius: 1rem;
+}
+
+figure figcaption {
+  position: absolute;
+  bottom: 10px;
+  right: 20px;
+  font-family: "Ubuntu", sans-serif;
+  color: #333333;
+}

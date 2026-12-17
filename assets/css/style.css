@@ -1,0 +1,199 @@
+:root {
+  --brown-color-1: #1b1a1a;
+  --brown-color-2: #775f5f;
+  --brown-color-3: #d4c5bf;
+}
+
+/* ---- MISE EN FORME DE LA PAGE ---- */
+
+body {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+}
+
+body * {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+/* Mise en page du HEADER et de la NAV*/
+header {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  height: 75px;
+  background-color: var(--brown-color-1);
+}
+
+/* ---- LA BARRE DE NAVIGATION ---- */
+nav {
+  position: relative;
+  width: 60%;
+}
+
+nav ul {
+  display: flex;
+  flex-direction: row;
+  justify-content: flex-start;
+  align-items: center;
+  gap: 2rem;
+  width: 100% !important;
+  height: 100%;
+}
+
+nav ul li {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  width: auto;
+  padding: 0;
+}
+nav ul li a,
+nav ul li a:visited,
+nav ul li a:active {
+  color: #d4c5bf !important;
+}
+
+nav a:hover {
+  background-color: #d4c5bf;
+  color: #1b1a1a !important;
+}
+
+nav ul li img {
+  position: relative;
+  width: 150px;
+  height: auto;
+  top: 0;
+  left: 0px;
+  border-radius: 0.2rem;
+  border: 1px solid var(--brown-color-1);
+}
+
+/* BLOC MAIN : CONTENEUR PRICIPAL DE CONTENU DU SITE */
+@media screen and (min-width: 600px) {
+  main {
+    width: 60%;
+  }
+}
+
+@media screen and (max-width: 599px) {
+  main {
+    width: 100%;
+  }
+}
+
+footer {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+
+  height: 14rem;
+  width: 100%;
+  margin-top: 2rem;
+  background-color: var(--brown-color-1);
+}
+
+footer .container {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  row-gap: 2rem;
+
+  height: 10rem;
+  width: 60%;
+  padding: 0;
+  margin: 0;
+  background-color: var(--brown-color-1);
+}
+
+footer ul {
+  display: flex;
+  flex-direction: column;
+  width: auto;
+}
+
+footer ul li {
+  list-style: none;
+  color: #d4c5bf;
+  width: 15rem;
+}
+
+footer p {
+  text-align: center;
+  color: #d4c5bf;
+}
+
+/* ---- LES TITRES H1 au H6 ---- */
+h1 {
+  font-family: "Ubuntu", sans-serif;
+  color: var(--brown-color-2);
+  font-size: unset;
+  font-size: 4rem;
+}
+
+h2 {
+  font-family: "Ubuntu", sans-serif;
+  color: var(--brown-color-2);
+  font-size: 3rem;
+  font-weight: 600;
+}
+
+h3,
+h4,
+h5,
+h6 {
+  font-family: "Ubuntu", sans-serif;
+  color: var(--brown-color-2);
+}
+
+/* ---- LES BLOCS DE SECTIONS ---- */
+
+section.image img {
+  width: 100%;
+  border-style: dotted;
+  border-width: 2px;
+  border-color: #1b1a1a;
+}
+
+section.presentation {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+}
+
+section.image figure {
+  width: 100%;
+}
+
+section.presentation figcaption {
+  font-size: 3rem;
+  font-family: "Ubuntu", sans-serif;
+  color: var(--brown-color-2);
+
+  font-weight: 700;
+  text-align: center;
+  margin-top: 1rem;
+}
+
+section:not(section.galerie) {
+  margin-top: 3rem;
+}
+
+section h2 {
+  margin-top: 3rem;
+  border-bottom: 3px solid #775f5f;
+  margin-bottom: 2rem;
+  width: auto;
+  font-style: bold;
+}
+section p {
+  padding-bottom: 1rem;
+}
