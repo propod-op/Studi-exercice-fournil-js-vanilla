@@ -5,6 +5,7 @@ div.fournil-title {
 div.fournil-title h1 {
   position: relative;
   font-family: var(--font-titre);
+  font-size: 4rem;
   color: var(--brown-color-2);
   width: auto;
 }

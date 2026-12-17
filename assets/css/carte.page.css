@@ -1,6 +1,29 @@
 /* Les blocs sont disposés avec une GRID */
 #page-carte section.galerie {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
   gap: 1rem;
+  overflow: hidden;
+  transition: all 1s ease;
+}
+
+#btn-tarifs {
+  font-family: var(--font-text);
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--brown-color-1);
+  margin: 1rem 0;
+}
+
+#btn-tarifs:hover {
+  cursor: pointer;
+  text-decoration: underline;
+}
+
+#page-carte section.galerie.closed {
+  height: 0;
+}
+
+#page-carte section.galerie.opened {
+  height: auto;
 }

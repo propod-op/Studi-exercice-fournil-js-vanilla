@@ -43,6 +43,9 @@ const mainTag = document.getElementsByTagName("main")[0];
 async function charger(pageHtml) {
   const response = await fetch(pageHtml);
   mainTag.innerHTML = await response.text();
+  if (pageHtml.includes("carte")) {
+    showHideTarifs();
+  }
 }
 
 function eventaMenu(classname, pageHtml) {
@@ -53,8 +56,19 @@ function eventaMenu(classname, pageHtml) {
   });
 }
 
+function showHideTarifs() {
+  const btnShowHideTarifs = document.getElementById("btn-tarifs");
+  btnShowHideTarifs.addEventListener("click", (event) => {
+    console.log("clicked tarifs !");
+    const galerie = document.getElementsByClassName("galerie tarifs")[0];
+    galerie.classList.toggle("closed");
+  });
+}
+
 eventaMenu("nav-link accueil", "/pages/accueil.html");
 eventaMenu("nav-link carte", "/pages/carte.html");
 eventaMenu("nav-link contact", "/pages/contact.html");
 
-window.addEventListener("load", () => charger("/pages/accueil.html"));
+window.addEventListener("load", async () => {
+  await charger("/pages/accueil.html");
+});
