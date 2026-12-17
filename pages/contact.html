@@ -1,135 +1,139 @@
-<section class="flex flex-col items-center mt-6">
-  <h2 class="text-2xl font-bold text-slate-800 mb-4">
-    Nous trouver et nous contacter
-  </h2>
-  <!-- Formulaire de contact -->
-  <form id="contactForm" class="space-y-5 w-1/2" novalidate>
-    <div class="grid grid-cols-1 sm:grid-cols-1 gap-5">
-      <div>
-        <label
-          for="prenom"
-          class="block text-sm font-semibold text-slate-700 mb-1"
-          >Prénom</label
-        >
-        <input
-          type="text"
-          id="prenom"
-          name="prenom"
-          required
-          class="w-full px-4 py-3 rounded-xl border border-slate-300 text-slate-900 text-sm focus:outline-none focus:ring-2 focus:ring-blue-600 focus:border-transparent transition-all placeholder:text-slate-400"
-          placeholder="Jean"
-        />
-        <p class="mt-1 text-xs text-red-500 hidden" id="error-prenom">
-          Veuillez entrer un prénom valide.
-        </p>
-      </div>
+<div id="page-contact">
+  <section class="flex flex-col items-center mt-6">
+    <h2 class="text-2xl font-bold text-slate-800 mb-4">
+      Nous trouver et nous contacter
+    </h2>
+    <!-- Formulaire de contact -->
+    <form id="contactForm" class="space-y-5 w-1/2" novalidate>
+      <div class="grid grid-cols-1 sm:grid-cols-1 gap-5">
+        <div>
+          <label
+            for="prenom"
+            class="block text-sm font-semibold text-slate-700 mb-1"
+            >Prénom</label
+          >
+          <input
+            type="text"
+            id="prenom"
+            name="prenom"
+            required
+            class="w-full px-4 py-3 rounded-xl border border-slate-300 text-slate-900 text-sm focus:outline-none focus:ring-2 focus:ring-blue-600 focus:border-transparent transition-all placeholder:text-slate-400"
+            placeholder="Jean"
+          />
+          <p class="mt-1 text-xs text-red-500 hidden" id="error-prenom">
+            Veuillez entrer un prénom valide.
+          </p>
+        </div>
 
-      <!-- Champ Nom -->
-      <div>
-        <label for="nom" class="block text-sm font-semibold text-slate-700 mb-1"
-          >Nom</label
-        >
-        <input
-          type="text"
-          id="nom"
-          name="nom"
-          required
-          class="w-full px-4 py-3 rounded-xl border border-slate-300 text-slate-900 text-sm focus:outline-none focus:ring-2 focus:ring-blue-600 focus:border-transparent transition-all placeholder:text-slate-400"
-          placeholder="Dupont"
-        />
-        <p class="mt-1 text-xs text-red-500 hidden" id="error-nom">
-          Veuillez entrer un nom valide.
-        </p>
-      </div>
-      <!-- Champ Email -->
-      <div>
-        <label
-          for="email"
-          class="block text-sm font-semibold text-slate-700 mb-1"
-          >Adresse Email</label
-        >
-        <input
-          type="email"
-          id="email"
-          name="email"
-          required
-          class="w-full px-4 py-3 rounded-xl border border-slate-300 text-slate-900 text-sm focus:outline-none focus:ring-2 focus:ring-blue-600 focus:border-transparent transition-all placeholder:text-slate-400"
-          placeholder="jean.dupont@example.com"
-        />
-        <p class="mt-1 text-xs text-red-500 hidden" id="error-email">
-          Veuillez entrer une adresse email valide.
-        </p>
-      </div>
+        <!-- Champ Nom -->
+        <div>
+          <label
+            for="nom"
+            class="block text-sm font-semibold text-slate-700 mb-1"
+            >Nom</label
+          >
+          <input
+            type="text"
+            id="nom"
+            name="nom"
+            required
+            class="w-full px-4 py-3 rounded-xl border border-slate-300 text-slate-900 text-sm focus:outline-none focus:ring-2 focus:ring-blue-600 focus:border-transparent transition-all placeholder:text-slate-400"
+            placeholder="Dupont"
+          />
+          <p class="mt-1 text-xs text-red-500 hidden" id="error-nom">
+            Veuillez entrer un nom valide.
+          </p>
+        </div>
+        <!-- Champ Email -->
+        <div>
+          <label
+            for="email"
+            class="block text-sm font-semibold text-slate-700 mb-1"
+            >Adresse Email</label
+          >
+          <input
+            type="email"
+            id="email"
+            name="email"
+            required
+            class="w-full px-4 py-3 rounded-xl border border-slate-300 text-slate-900 text-sm focus:outline-none focus:ring-2 focus:ring-blue-600 focus:border-transparent transition-all placeholder:text-slate-400"
+            placeholder="jean.dupont@example.com"
+          />
+          <p class="mt-1 text-xs text-red-500 hidden" id="error-email">
+            Veuillez entrer une adresse email valide.
+          </p>
+        </div>
 
-      <!-- Champ Sujet -->
-      <div>
-        <label
-          for="sujet"
-          class="block text-sm font-semibold text-slate-700 mb-1"
-          >Sujet</label
-        >
-        <input
-          type="text"
-          id="sujet"
-          name="sujet"
-          required
-          class="w-full px-4 py-3 rounded-xl border border-slate-300 text-slate-900 text-sm focus:outline-none focus:ring-2 focus:ring-blue-600 focus:border-transparent transition-all placeholder:text-slate-400"
-          placeholder="Objet de votre message"
-        />
-        <p class="mt-1 text-xs text-red-500 hidden" id="error-sujet">
-          Veuillez indiquer un sujet.
-        </p>
-      </div>
+        <!-- Champ Sujet -->
+        <div>
+          <label
+            for="sujet"
+            class="block text-sm font-semibold text-slate-700 mb-1"
+            >Sujet</label
+          >
+          <input
+            type="text"
+            id="sujet"
+            name="sujet"
+            required
+            class="w-full px-4 py-3 rounded-xl border border-slate-300 text-slate-900 text-sm focus:outline-none focus:ring-2 focus:ring-blue-600 focus:border-transparent transition-all placeholder:text-slate-400"
+            placeholder="Objet de votre message"
+          />
+          <p class="mt-1 text-xs text-red-500 hidden" id="error-sujet">
+            Veuillez indiquer un sujet.
+          </p>
+        </div>
 
-      <!-- Champ Message -->
-      <div>
-        <label
-          for="message"
-          class="block text-sm font-semibold text-slate-700 mb-1"
-          >Message</label
-        >
-        <textarea
-          id="message"
-          name="message"
-          rows="4"
-          required
-          class="w-full px-4 py-3 rounded-xl border border-slate-300 text-slate-900 text-sm focus:outline-none focus:ring-2 focus:ring-blue-600 focus:border-transparent transition-all placeholder:text-slate-400 resize-none"
-          placeholder="Votre message ici..."
-        ></textarea>
-        <p class="mt-1 text-xs text-red-500 hidden" id="error-message">
-          Votre message doit contenir au moins 10 caractères.
-        </p>
-      </div>
+        <!-- Champ Message -->
+        <div>
+          <label
+            for="message"
+            class="block text-sm font-semibold text-slate-700 mb-1"
+            >Message</label
+          >
+          <textarea
+            id="message"
+            name="message"
+            rows="4"
+            required
+            class="w-full px-4 py-3 rounded-xl border border-slate-300 text-slate-900 text-sm focus:outline-none focus:ring-2 focus:ring-blue-600 focus:border-transparent transition-all placeholder:text-slate-400 resize-none"
+            placeholder="Votre message ici..."
+          ></textarea>
+          <p class="mt-1 text-xs text-red-500 hidden" id="error-message">
+            Votre message doit contenir au moins 10 caractères.
+          </p>
+        </div>
 
-      <!-- Bouton Envoyer -->
-      <button
-        type="submit"
-        id="submitBtn"
-        class="w-full bg-blue-600 hover:bg-blue-700 text-white font-semibold py-3.5 px-6 rounded-xl shadow-lg shadow-blue-600/20 transition-all duration-200 flex items-center justify-center space-x-2"
-      >
-        <span id="btnText">Envoyer le message</span>
-        <svg
-          id="spinner"
-          class="animate-spin h-5 w-5 text-white hidden"
-          xmlns="http://www.w3.org/2000/svg"
-          fill="none"
-          viewBox="0 0 24 24"
+        <!-- Bouton Envoyer -->
+        <button
+          type="submit"
+          id="submitBtn"
+          class="w-full bg-blue-600 hover:bg-blue-700 text-white font-semibold py-3.5 px-6 rounded-xl shadow-lg shadow-blue-600/20 transition-all duration-200 flex items-center justify-center space-x-2"
         >
-          <circle
-            class="opacity-25"
-            cx="12"
-            cy="12"
-            r="10"
-            stroke="currentColor"
-            stroke-width="4"
-          ></circle>
-          <path
-            class="opacity-75"
-            fill="currentColor"
-            d="M4 12a8 8 0 018-8V0C5.373 0 0 5.373 0 12h4zm2 5.291A7.962 7.962 0 014 12H0c0 3.042 1.135 5.824 3 7.938l3-2.647z"
-          ></path>
-        </svg>
-      </button>
-    </div>
-  </form>
-</section>
+          <span id="btnText">Envoyer le message</span>
+          <svg
+            id="spinner"
+            class="animate-spin h-5 w-5 text-white hidden"
+            xmlns="http://www.w3.org/2000/svg"
+            fill="none"
+            viewBox="0 0 24 24"
+          >
+            <circle
+              class="opacity-25"
+              cx="12"
+              cy="12"
+              r="10"
+              stroke="currentColor"
+              stroke-width="4"
+            ></circle>
+            <path
+              class="opacity-75"
+              fill="currentColor"
+              d="M4 12a8 8 0 018-8V0C5.373 0 0 5.373 0 12h4zm2 5.291A7.962 7.962 0 014 12H0c0 3.042 1.135 5.824 3 7.938l3-2.647z"
+            ></path>
+          </svg>
+        </button>
+      </div>
+    </form>
+  </section>
+</div>

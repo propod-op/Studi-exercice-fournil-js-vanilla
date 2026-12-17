@@ -1,48 +1,6 @@
-/* SECTION GALERIE (fin de la page d'accueil) */
-
 /* Les blocs sont disposés avec une GRID */
-section.galerie .conteneur {
+#page-carte section.galerie {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
   gap: 1rem;
-}
-/* La prepmiere prend 3 unités en largeur */
-section.galerie .conteneur article:first-child {
-  grid-column: span 2;
-}
-section.galerie .conteneur article:last-child {
-  grid-column: span 2;
-}
-
-/* LES ARTICLES */
-
-article {
-  position: relative;
-  display: flex;
-  flex-direction: column;
-
-  border: 2px solid #775f5f;
-  border-style: dotted;
-  border-radius: 1rem;
-  padding: 0;
-
-  overflow: hidden;
-}
-
-article h3 {
-  position: relative;
-  display: flex;
-  flex-direction: row;
-  justify-items: center;
-
-  background-color: #775f5f;
-  color: #ece8e8;
-  padding: 0.5rem 1rem;
-  font-size: 1.2rem;
-  min-height: 48px;
-}
-
-article p {
-  padding: 1rem;
-  background-color: #ffffff;
 }

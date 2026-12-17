@@ -1,4 +1,16 @@
 /* CSS Contact */
+
 #contactForm {
-  width: 80%;
+  width: 100%;
+}
+#page-contact h2 {
+  font-size: 2rem;
+  width: auto;
+  text-align: start;
+}
+
+#page-contact button[type="submit"] {
+  font-family: var(--font-titre);
+  font-weight: 100;
+  background-color: var(--brown-color-1);
 }

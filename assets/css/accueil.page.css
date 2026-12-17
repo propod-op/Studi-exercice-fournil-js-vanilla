@@ -1,3 +1,21 @@
+div.fournil-title {
+  position: relative;
+}
+
+div.fournil-title h1 {
+  position: relative;
+  font-family: var(--font-titre);
+  color: var(--brown-color-2);
+  width: auto;
+}
+
+div.fournil-title p {
+  position: relative;
+  max-width: auto;
+  top: -10px;
+  right: -170px;
+}
+
 figure {
   position: relative;
 }
@@ -12,4 +30,19 @@ figure figcaption {
   right: 20px;
   font-family: "Ubuntu", sans-serif;
   color: #333333;
+}
+
+/* Les blocs sont disposés avec une GRID */
+#page-accueil section.galerie {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 1rem;
+}
+
+div.frise-baguette {
+  background-image: url("../images/frise-baguette.png");
+  background-repeat: repeat;
+  background-size: contain;
+  height: 2rem;
+  margin: 2rem 0;
 }

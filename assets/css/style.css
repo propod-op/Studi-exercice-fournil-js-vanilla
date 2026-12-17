@@ -1,7 +1,21 @@
+@import url("https://fonts.googleapis.com/css2?family=Berkshire+Swash&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Berkshire+Swash&family=Rubik+Dirt&display=swap");
+
 :root {
-  --brown-color-1: #1b1a1a;
+  --brown-color-0: #22211f;
+  --brown-color-1: #3f3939;
   --brown-color-2: #775f5f;
   --brown-color-3: #d4c5bf;
+
+  /*--font-titre: "Berkshire Swash", serif;*/
+  --font-titre: "Rubik Dirt", serif;
+  --font-texte: "Ubuntu", sans-serif;
+}
+
+.font-berkshire {
+  font-family: "Berkshire Swash", serif;
+  font-weight: 400;
+  font-style: normal;
 }
 
 /* ---- MISE EN FORME DE LA PAGE ---- */
@@ -52,16 +66,21 @@ nav ul li {
   align-items: flex-start;
   width: auto;
   padding: 0;
+  border-radius: 1rem 2rem 1.2rem 2.2rem;
+  overflow: hidden;
 }
+
 nav ul li a,
 nav ul li a:visited,
 nav ul li a:active {
-  color: #d4c5bf !important;
+  font-family: var(--font-titre);
+  font-size: 1.2rem !important;
+  color: #dddddd !important;
 }
 
 nav a:hover {
-  background-color: #d4c5bf;
-  color: #1b1a1a !important;
+  background-color: var(--brown-color-3);
+  color: var(--brown-color-1) !important;
 }
 
 nav ul li img {
@@ -121,35 +140,34 @@ footer ul {
 
 footer ul li {
   list-style: none;
-  color: #d4c5bf;
+  color: var(--brown-color-3);
   width: 15rem;
 }
 
 footer p {
   text-align: center;
-  color: #d4c5bf;
+  color: var(--brown-color-3);
 }
 
 /* ---- LES TITRES H1 au H6 ---- */
 h1 {
-  font-family: "Ubuntu", sans-serif;
+  font-family: var(--font-titre);
+
   color: var(--brown-color-2);
   font-size: unset;
   font-size: 4rem;
 }
 
 h2 {
-  font-family: "Ubuntu", sans-serif;
   color: var(--brown-color-2);
   font-size: 3rem;
-  font-weight: 600;
 }
 
 h3,
 h4,
 h5,
 h6 {
-  font-family: "Ubuntu", sans-serif;
+  font-family: var(--font-texte);
   color: var(--brown-color-2);
 }
 
@@ -159,7 +177,7 @@ section.image img {
   width: 100%;
   border-style: dotted;
   border-width: 2px;
-  border-color: #1b1a1a;
+  border-color: var(--brown-color-1);
 }
 
 section.presentation {
@@ -175,7 +193,7 @@ section.image figure {
 
 section.presentation figcaption {
   font-size: 3rem;
-  font-family: "Ubuntu", sans-serif;
+  font-family: var(--font-texte);
   color: var(--brown-color-2);
 
   font-weight: 700;
@@ -188,6 +206,10 @@ section:not(section.galerie) {
 }
 
 section h2 {
+  font-family: var(--font-titre);
+  color: var(--brown-color-1);
+  font-size: 3rem;
+
   margin-top: 3rem;
   border-bottom: 3px solid #775f5f;
   margin-bottom: 2rem;
@@ -196,4 +218,45 @@ section h2 {
 }
 section p {
   padding-bottom: 1rem;
+}
+
+/* LES ARTICLES */
+
+article {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+
+  border: 2px solid #775f5f;
+  border-style: dotted;
+  border-radius: 1rem;
+  padding: 0;
+
+  overflow: hidden;
+}
+
+article h3 {
+  position: relative;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+
+  background-color: #52473d;
+
+  font-family: var(--font-text);
+  font-weight: 600;
+  color: #ffffff;
+  padding: 0.5rem 1rem;
+  font-size: 1.2rem;
+  min-height: 48px;
+}
+
+article p {
+  padding: 1rem;
+  background-color: #fafaf9;
+}
+
+article div {
+  text-align: end;
+  padding: 1rem;
 }
