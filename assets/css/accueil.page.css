@@ -17,6 +17,14 @@ div.fournil-title p {
   right: -170px;
 }
 
+/* Image en grand : "section image" */
+section.image img {
+  width: 100%;
+  border-style: dotted;
+  border-width: 2px;
+  border-color: var(--brown-color-1);
+}
+
 figure {
   position: relative;
 }
@@ -40,6 +48,16 @@ figure figcaption {
   gap: 1rem;
 }
 
+#page-accueil article:first-child {
+  grid-column: span 2;
+  overflow: hidden;
+}
+#page-accueil article:first-child img {
+  aspect-ratio: 1/1;
+  width: 100%;
+  height: 400px;
+}
+
 div.frise-baguette {
   background-image: url("../images/frise-baguette.png");
   background-repeat: repeat;
@@ -47,3 +65,6 @@ div.frise-baguette {
   height: 2rem;
   margin: 2rem 0;
 }
+
+/* Attention : prevoir des images de galerie de 330x300px */
+/* Attention : prevoir une image  de galerie (n°1) de 680x220px */

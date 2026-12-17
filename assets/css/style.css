@@ -55,7 +55,7 @@ nav ul {
   flex-direction: row;
   justify-content: flex-start;
   align-items: center;
-  gap: 2rem;
+  gap: 1rem;
   width: 100% !important;
   height: 100%;
 }
@@ -74,7 +74,7 @@ nav ul li a,
 nav ul li a:visited,
 nav ul li a:active {
   font-family: var(--font-titre);
-  font-size: 1.2rem !important;
+  font-size: 1rem !important;
   color: #dddddd !important;
 }
 
@@ -166,29 +166,6 @@ h6 {
   color: var(--brown-color-2);
 }
 
-/* ---- LES BLOCS DE SECTIONS ---- */
-
-section.image img {
-  width: 100%;
-  border-style: dotted;
-  border-width: 2px;
-  border-color: var(--brown-color-1);
-}
-
-section.image figure {
-  width: 100%;
-}
-
-section.presentation figcaption {
-  font-size: 3rem;
-  font-family: var(--font-texte);
-  color: var(--brown-color-2);
-
-  font-weight: 700;
-  text-align: center;
-  margin-top: 1rem;
-}
-
 section:not(section.galerie) {
   margin-top: 3rem;
 }
@@ -220,6 +197,7 @@ article {
   border-radius: 1rem;
   padding: 0;
 
+  height: 400px;
   overflow: hidden;
 }
 
@@ -237,6 +215,11 @@ article h3 {
   padding: 0.5rem 1rem;
   font-size: 1.2rem;
   min-height: 48px;
+}
+
+/* les images des articles sont en 330x220px */
+article img {
+  height: 220px;
 }
 
 article p {

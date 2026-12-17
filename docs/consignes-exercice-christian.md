@@ -48,13 +48,17 @@ Consignes :
 
 ✅ Dans index.html, créez une section « Notre boutique » contenant 6 figure (images de pains/viennoiseries) dans un div class="galerie".
 
-❌ Galerie en Grid : repeat(auto-fit, minmax(220px, 1fr)), gap: 1rem ; images en width: 100%, height: 200px, object-fit: cover.
+✅ Galerie en Grid : repeat(auto-fit, minmax(220px, 1fr)), gap: 1rem ; images en width: 100%, height: 200px, object-fit: cover.
 
-Faites en sorte que la première photo occupe 2 colonnes (span 2) sur grand écran.
-Mettez en page la section « Infos pratiques » (adresse, horaires, téléphone) : 2 colonnes égales avec Grid.
-Sur chaque figure, ajoutez un badge « Nouveau » en position: absolute (parent en relative) sur 2 d'entre elles.
-Rendez le header collant (position: sticky; top: 0; z-index: 10).
-Réduisez la fenêtre : la galerie s'adapte-t-elle sans aucune media query ?
+✅ Faites en sorte que la première photo occupe 2 colonnes (span 2) sur grand écran.
+
+✅ Mettez en page la section « Infos pratiques » (adresse, horaires, téléphone) : 2 colonnes égales avec Grid.
+
+❌ Sur chaque figure, ajoutez un badge « Nouveau » en position: absolute (parent en relative) sur 2 d'entre elles.
+
+❌ Rendez le header collant (position: sticky; top: 0; z-index: 10).
+
+❌ Réduisez la fenêtre : la galerie s'adapte-t-elle sans aucune media query ?
 
 ## JOUR 4
 
