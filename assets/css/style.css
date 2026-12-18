@@ -51,20 +51,6 @@ header {
 }
 
 /* ---- LA BARRE DE NAVIGATION ---- */
-nav {
-  position: relative;
-  width: 60%;
-}
-
-nav ul {
-  display: flex;
-  flex-direction: row;
-  justify-content: flex-start;
-  align-items: center;
-  gap: 1rem;
-  width: 100% !important;
-  height: 100%;
-}
 
 nav ul li {
   display: flex;
@@ -97,19 +83,6 @@ nav ul li img {
   left: 0px;
   border-radius: 0.2rem;
   border: 1px solid var(--brown-color-1);
-}
-
-/* BLOC MAIN : CONTENEUR PRICIPAL DE CONTENU DU SITE */
-@media screen and (min-width: 600px) {
-  main {
-    width: 60%;
-  }
-}
-
-@media screen and (max-width: 599px) {
-  main {
-    width: 100%;
-  }
 }
 
 footer {
@@ -173,7 +146,7 @@ h6 {
 }
 
 section:not(section.galerie) {
-  margin-top: 3rem;
+  margin-top: 1rem;
 }
 
 section h2 {
@@ -225,7 +198,7 @@ article h3 {
 
 article span.nouveau {
   position: absolute;
-  background-image: url("../images/badge-nouveau.png");
+  background-image: url("../images/sources/badge-nouveau.png");
   background-size: contain;
   transform: rotate(10deg);
 
@@ -237,6 +210,11 @@ article span.nouveau {
 
 /* les images des articles sont en 330x220px */
 article img {
+  position: relative;
+  top: 0;
+
+  aspect-ratio: 3/2;
+  width: 100%;
   height: 220px;
 }
 

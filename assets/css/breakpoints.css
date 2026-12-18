@@ -1,0 +1,53 @@
+/* Base : mobile (par défaut, aucune media query nécessaire) */
+main {
+  width: 90%;
+}
+
+nav {
+  position: relative;
+  width: 100%;
+  padding: 0.2rem 1rem;
+}
+
+nav ul {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  gap: 0.2rem;
+  width: 100% !important;
+  height: 100%;
+}
+
+nav ul li:first-child {
+  display: none;
+}
+
+/* Tablette */
+@media (min-width: 768px) {
+  main {
+    width: 90%;
+  }
+  nav {
+    width: 100%;
+  }
+
+  nav ul {
+    gap: 1rem;
+  }
+
+  nav ul li:first-child {
+    display: flex;
+  }
+}
+
+/* Desktop */
+@media (min-width: 1024px) {
+  main {
+    width: 70%;
+    padding: 0 1rem;
+  }
+  nav {
+    width: 100%;
+  }
+}
